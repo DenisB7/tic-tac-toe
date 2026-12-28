@@ -1,7 +1,5 @@
 # React project - TIC-TAC-TOE
-React practice project using new official tutorial https://react.dev/
-
-With additional features:
+Simple tic-tac-toe, but with additional features on top of it:
 1. For the current move only, now it shows “You are at move #…” instead of a button
 2. Board was rewrote to use two loops to make the squares instead of hardcoding them
 3. Toggle button added that lets you sort the moves in either ascending or descending order
